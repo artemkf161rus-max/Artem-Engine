@@ -1,0 +1,20 @@
+[gd_resource type="Resource" script_class="SongMetadata" format=3 uid="uid://comnwrlg3bck2"]
+
+[ext_resource type="Script" uid="uid://b7lu04jsahckp" path="res://scripts/resources/icon.gd" id="1_51ii3"]
+[ext_resource type="Script" uid="uid://3bi6wwv6us1w" path="res://scripts/resources/songs/metadata.gd" id="1_bsbrc"]
+[ext_resource type="Texture2D" uid="uid://dqxo8th0qr64y" path="res://assets/songs/senpai/icon-senpai.png" id="2_2g8qp"]
+
+[sub_resource type="Resource" id="Resource_rl6ui"]
+script = ExtResource("1_51ii3")
+texture = ExtResource("2_2g8qp")
+color = Color(1, 0.6666667, 0.43529412, 1)
+metadata/_custom_type_script = "uid://b7lu04jsahckp"
+
+[resource]
+script = ExtResource("1_bsbrc")
+display_name = &"Senpai"
+icon = SubResource("Resource_rl6ui")
+difficulty_song_overrides = Dictionary[String, StringName]({
+"erect": &"dad_battle_erect",
+"nightmare": &"dad_battle_erect"
+})

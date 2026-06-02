@@ -1,0 +1,14 @@
+[gd_resource type="Resource" script_class="SongAssets" format=3 uid="uid://cg68x07j7cauc"]
+
+[ext_resource type="PackedScene" uid="uid://bm0fb28jg0uki" path="res://scenes/game/characters/parents_christmas.tscn" id="1_15mll"]
+[ext_resource type="Script" uid="uid://dk2lxfhv5lvf4" path="res://scripts/resources/songs/assets.gd" id="1_l70c3"]
+[ext_resource type="PackedScene" uid="uid://bu44d2he2dxm3" path="res://scenes/game/characters/bf.tscn" id="2_jbw3q"]
+[ext_resource type="PackedScene" uid="uid://bragoy3tisav2" path="res://scenes/game/characters/gf.tscn" id="4_mp6ec"]
+[ext_resource type="PackedScene" uid="uid://0ih6j18ov417" path="res://scenes/game/stages/stage.tscn" id="5_vyk1b"]
+
+[resource]
+script = ExtResource("1_l70c3")
+player = ExtResource("2_jbw3q")
+spectator = ExtResource("4_mp6ec")
+opponent = ExtResource("1_15mll")
+stage = ExtResource("5_vyk1b")

@@ -1,0 +1,14 @@
+[gd_resource type="Resource" script_class="SongAssets" format=3 uid="uid://cg68x07j7cauc"]
+
+[ext_resource type="PackedScene" uid="uid://cdlt4jc7j8122" path="res://scenes/game/characters/dad.tscn" id="1_arivp"]
+[ext_resource type="Script" uid="uid://dk2lxfhv5lvf4" path="res://scripts/resources/songs/assets.gd" id="1_l70c3"]
+[ext_resource type="PackedScene" uid="uid://bv6yjr8gjtef4" path="res://scenes/game/characters/bf_pixel.tscn" id="2_lhfr8"]
+[ext_resource type="PackedScene" uid="uid://bragoy3tisav2" path="res://scenes/game/characters/gf.tscn" id="4_mp6ec"]
+[ext_resource type="PackedScene" uid="uid://0ih6j18ov417" path="res://scenes/game/stages/stage.tscn" id="5_ac1x3"]
+
+[resource]
+script = ExtResource("1_l70c3")
+player = ExtResource("2_lhfr8")
+spectator = ExtResource("4_mp6ec")
+opponent = ExtResource("1_arivp")
+stage = ExtResource("5_ac1x3")

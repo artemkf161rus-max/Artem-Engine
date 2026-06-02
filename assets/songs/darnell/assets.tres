@@ -1,0 +1,14 @@
+[gd_resource type="Resource" script_class="SongAssets" format=3 uid="uid://cg68x07j7cauc"]
+
+[ext_resource type="Script" uid="uid://dk2lxfhv5lvf4" path="res://scripts/resources/songs/assets.gd" id="1_l70c3"]
+[ext_resource type="PackedScene" uid="uid://dx13k6w54if1l" path="res://scenes/game/characters/darnell.tscn" id="1_n6jfr"]
+[ext_resource type="PackedScene" uid="uid://dr24tjg5bcvow" path="res://scenes/game/characters/pico.tscn" id="2_n6jfr"]
+[ext_resource type="PackedScene" uid="uid://s7la6mup6cwb" path="res://scenes/game/characters/nene.tscn" id="4_1x2ie"]
+[ext_resource type="PackedScene" uid="uid://0ih6j18ov417" path="res://scenes/game/stages/stage.tscn" id="5_fo2xg"]
+
+[resource]
+script = ExtResource("1_l70c3")
+player = ExtResource("2_n6jfr")
+spectator = ExtResource("4_1x2ie")
+opponent = ExtResource("1_n6jfr")
+stage = ExtResource("5_fo2xg")
