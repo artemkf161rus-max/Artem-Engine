@@ -16,6 +16,15 @@ func _ready() -> void:
 	Engine.time_scale = 1.0
 	change_selection()
 
+	# Синхронизация текста кнопки ботплея
+	for option: ListedAlphabet in options.get_children():
+		if option.name.to_lower() == "botplay":
+			if Game.instance and Game.instance.botplay_enabled:
+				option.text = "Botplay: ON"
+			else:
+				option.text = "Botplay: OFF"
+			break
+
 	root.modulate.a = 0.5
 	var tween: Tween = create_tween().set_ease(Tween.EASE_OUT)\
 			.set_trans(Tween.TRANS_SINE)
@@ -71,6 +80,23 @@ func _input(event: InputEvent) -> void:
 				&"quit":
 					close()
 					Game.instance.finish_song(true)
+				&"botplay":
+					if not is_instance_valid(Game.instance):
+						return
+					
+					Game.instance.botplay_enabled = not Game.instance.botplay_enabled
+					
+					if is_instance_valid(Game.instance.player_field):
+						Game.instance.save_score = false
+						Game.instance.player_field.takes_input = not Game.instance.botplay_enabled
+						for receptor in Game.instance.player_field.receptors:
+							receptor.takes_input = not Game.instance.botplay_enabled
+							receptor.automatically_play_static = Game.instance.botplay_enabled
+					
+					if Game.instance.botplay_enabled:
+						option.text = "Botplay: ON"
+					else:
+						option.text = "Botplay: OFF"
 				_:
 					printerr("Pause Option %s unimplemented." % type)
 

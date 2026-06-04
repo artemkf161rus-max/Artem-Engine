@@ -49,7 +49,8 @@ metadata/_custom_type_script = "uid://bbfskuw2fyle3"
 
 [node name="background" type="Sprite2D" parent="." unique_id=505659536]
 unique_name_in_owner = true
-position = Vector2(640, 360)
+position = Vector2(639.99994, 359.5)
+scale = Vector2(0.9953343, 0.9849315)
 texture = ExtResource("1_2q4rq")
 
 [node name="songs" type="Node2D" parent="." unique_id=280316050]

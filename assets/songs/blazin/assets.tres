@@ -4,11 +4,11 @@
 [ext_resource type="Script" uid="uid://dk2lxfhv5lvf4" path="res://scripts/resources/songs/assets.gd" id="1_l70c3"]
 [ext_resource type="PackedScene" uid="uid://bh5vnsmdwoatu" path="res://scenes/game/characters/pico_player.tscn" id="2_gctjc"]
 [ext_resource type="PackedScene" uid="uid://s7la6mup6cwb" path="res://scenes/game/characters/nene.tscn" id="4_fj3l1"]
-[ext_resource type="PackedScene" uid="uid://0ih6j18ov417" path="res://scenes/game/stages/stage.tscn" id="5_u5npo"]
+[ext_resource type="PackedScene" uid="uid://dhtct6lrdao7r" path="res://scenes/game/stages/philly_streets_erect.tscn" id="5_gjqaa"]
 
 [resource]
 script = ExtResource("1_l70c3")
 player = ExtResource("2_gctjc")
 spectator = ExtResource("4_fj3l1")
 opponent = ExtResource("1_gjqaa")
-stage = ExtResource("5_u5npo")
+stage = ExtResource("5_gjqaa")

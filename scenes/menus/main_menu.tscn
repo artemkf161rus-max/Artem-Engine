@@ -105,7 +105,7 @@ libraries/ = SubResource("AnimationLibrary_08ydn")
 
 [node name="camera" type="Camera2D" parent="." unique_id=1616268641]
 unique_name_in_owner = true
-position = Vector2(640, 360)
+position = Vector2(634, 360)
 position_smoothing_enabled = true
 position_smoothing_speed = 3.0
 
@@ -120,7 +120,7 @@ offset_top = 21.0
 offset_bottom = -8.0
 grow_horizontal = 2
 grow_vertical = 2
-text = "NULL ENGINE REIMAGINED 1.0"
+text = "Artem Engine 1.0"
 label_settings = SubResource("LabelSettings_lig6g")
 vertical_alignment = 2
 
@@ -151,7 +151,7 @@ animation_name = &"storymode"
 position = Vector2(0, 40)
 sprite_frames = ExtResource("4_c5hes")
 animation = &"storymode idle"
-frame_progress = 0.3624557
+frame_progress = 0.97440726
 script = ExtResource("4_emyfo")
 playing = true
 
@@ -166,7 +166,7 @@ animation_name = &"freeplay"
 position = Vector2(0, 61)
 sprite_frames = ExtResource("4_c5hes")
 animation = &"freeplay idle"
-frame_progress = 0.713071
+frame_progress = 0.32507366
 script = ExtResource("4_emyfo")
 playing = true
 
@@ -182,7 +182,7 @@ animation_name = &"credits"
 position = Vector2(0.5, 94)
 sprite_frames = ExtResource("4_c5hes")
 animation = &"credits idle"
-frame_progress = 0.891832
+frame_progress = 0.5139201
 script = ExtResource("4_emyfo")
 playing = true
 
@@ -198,6 +198,6 @@ animation_name = &"options"
 position = Vector2(0.5, 118)
 sprite_frames = ExtResource("4_c5hes")
 animation = &"options idle"
-frame_progress = 0.43985125
+frame_progress = 0.051693566
 script = ExtResource("4_emyfo")
 playing = true

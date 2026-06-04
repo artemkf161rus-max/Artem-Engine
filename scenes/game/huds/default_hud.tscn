@@ -10,28 +10,13 @@
 [ext_resource type="FontFile" uid="uid://b5sq5n4iqxrih" path="res://assets/fonts/funkin.ttf" id="8_in2av"]
 [ext_resource type="Script" uid="uid://pc372g2dpnb3" path="res://scenes/game/huds/default_hud/countdown_container.gd" id="9_6w54d"]
 [ext_resource type="Script" uid="uid://rhmplnbdvgkx" path="res://scenes/game/huds/default_hud/song_label.gd" id="9_mucs8"]
+[ext_resource type="Texture2D" uid="uid://c5a7qge3uf4vw" path="res://assets/assets/hud/outline.png" id="11_mucs8"]
 
 [sub_resource type="StyleBoxFlat" id="StyleBoxFlat_7vjxi"]
 bg_color = Color(0.529412, 0.545098, 0.545098, 1)
 
 [sub_resource type="StyleBoxFlat" id="StyleBoxFlat_sakno"]
 bg_color = Color(0.905882, 0.92549, 0.933333, 1)
-
-[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_wblnk"]
-bg_color = Color(0, 0, 0, 0)
-border_width_left = 6
-border_width_top = 6
-border_width_right = 6
-border_width_bottom = 6
-border_color = Color(0, 0, 0, 1)
-corner_radius_top_left = 12
-corner_radius_top_right = 12
-corner_radius_bottom_right = 12
-corner_radius_bottom_left = 12
-expand_margin_left = 4.0
-expand_margin_top = 4.0
-expand_margin_right = 4.0
-expand_margin_bottom = 4.0
 
 [sub_resource type="LabelSettings" id="LabelSettings_ku58i"]
 font = ExtResource("5_gpwne")
@@ -83,15 +68,6 @@ theme_override_styles/fill = SubResource("StyleBoxFlat_sakno")
 value = 50.0
 fill_mode = 1
 show_percentage = false
-
-[node name="outline" type="Panel" parent="health_bar/bar" unique_id=1733593882]
-layout_mode = 1
-anchors_preset = 15
-anchor_right = 1.0
-anchor_bottom = 1.0
-grow_horizontal = 2
-grow_vertical = 2
-theme_override_styles/panel = SubResource("StyleBoxFlat_wblnk")
 
 [node name="icons" type="Node2D" parent="health_bar" unique_id=26115744]
 
@@ -161,7 +137,7 @@ unique_name_in_owner = true
 z_index = 1
 
 [node name="opponent" parent="note_fields" unique_id=788558760 instance=ExtResource("2_0rw2j")]
-position = Vector2(320, 100)
+position = Vector2(315, 100)
 use_note_splashes = false
 default_note_splash = ExtResource("3_1ubyb")
 
@@ -170,6 +146,12 @@ position = Vector2(960, 100)
 takes_input = true
 side = 1
 default_note_splash = ExtResource("3_1ubyb")
+
+[node name="outline" type="Sprite2D" parent="." unique_id=705303408]
+z_index = -1
+position = Vector2(641, 640)
+scale = Vector2(1.0699189, 1.6842102)
+texture = ExtResource("11_mucs8")
 
 [connection signal="downscroll_changed" from="." to="health_bar" method="_on_hud_downscroll_changed"]
 [connection signal="downscroll_changed" from="." to="song_label" method="_on_hud_downscroll_changed"]

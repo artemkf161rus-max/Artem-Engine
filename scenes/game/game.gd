@@ -26,6 +26,11 @@ var opponent_field: NoteField = null
 var song_started: bool = false
 var save_score: bool = true
 
+var botplay_enabled: bool = false:
+	set(value):
+		botplay_enabled = value
+		botplay_changed.emit(botplay_enabled)
+
 @onready var stage_container: Node2D = $stage
 @onready var characters_container: Node2D = $characters
 
@@ -151,14 +156,24 @@ func _input(event: InputEvent) -> void:
 		process_mode = Node.PROCESS_MODE_DISABLED
 		conductor.active = false
 
+	# БОТПЛЕЙ ПО КЛАВИШЕ B
+	if event is InputEventKey and event.keycode == KEY_B:
+		if is_instance_valid(player_field):
+			save_score = false
+			botplay_enabled = not botplay_enabled
+			
+			player_field.takes_input = not botplay_enabled
+			for receptor in player_field.receptors:
+				receptor.takes_input = not botplay_enabled
+				receptor.automatically_play_static = botplay_enabled
+
 	if event.is_action(&"toggle_botplay") and is_instance_valid(player_field):
 		save_score = false
-		player_field.takes_input = not player_field.takes_input
+		botplay_enabled = not botplay_enabled
 
 		for receptor: Receptor in player_field.receptors:
-			receptor.takes_input = player_field.takes_input
-			receptor.automatically_play_static = not player_field.takes_input
-		botplay_changed.emit(not player_field.takes_input)
+			receptor.takes_input = not botplay_enabled
+			receptor.automatically_play_static = botplay_enabled
 
 	if not OS.is_debug_build():
 		return
