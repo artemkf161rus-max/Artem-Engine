@@ -8,7 +8,7 @@ A full-featured, stable FNF engine built on Godot. Includes all essential featur
 
 - ✔ Fixed pause menu with botplay sync
 
-- ✔ Works on Windows (Web port partially available)
+- ✔ Works on Windows
 
 - ✔ GPLv3 compliant
 
